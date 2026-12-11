@@ -6,7 +6,7 @@ kernel32 = ctypes.WinDLL('kernel32')
 
 def performance():
     counter = kernel32.QueryPerformanceCounter
-    counter.argtypes = [ctypes.POINTER(ctypes.c_longlong)]
+    counter.argtypes = [ctypes.c_void_p]
     counter.restype = ctypes.c_int
     large = ctypes.c_longlong()
     counter(ctypes.byref(large))
