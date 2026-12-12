@@ -1,7 +1,6 @@
 import ctypes
 from ctypes import POINTER
 
-user32 = ctypes.WinDLL('user32')
 kernel32 = ctypes.WinDLL('kernel32')
 
 def performance():
