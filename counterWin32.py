@@ -14,7 +14,7 @@ def performance():
 
 def get_frequency():
     frequency = kernel32.QueryPerformanceFrequency
-    frequency.argtypes = [ctypes.POINTER(ctypes.c_longlong)]
+    frequency.argtypes = [ctypes.c_void_p]
     frequency.restype = ctypes.c_int
     large = ctypes.c_longlong()
     frequency(ctypes.byref(large))
