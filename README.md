@@ -2,7 +2,7 @@
 These are experiments about calling low level system functions
 
 # counterWin32.py  
-- Program measures printing time in nanoseconds leveraging ctypes and Win32 API functions.
+- Program measures printing time in nanoseconds leveraging ctypes and QueryPerformanceCounter.
 
 # HelloSDL3.asm  
 - Assembly program(`Flat Assembler`) that manually writes Import Address Table & Export Address Table calls functions(`WIN64` calling convention) from  `SDL3.DLL`  `MSVCRT.DLL` `KERNEL32.DLL`
