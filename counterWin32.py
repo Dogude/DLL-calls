@@ -1,5 +1,4 @@
 import ctypes
-from ctypes import POINTER
 
 kernel32 = ctypes.WinDLL('kernel32')
 
