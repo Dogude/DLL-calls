@@ -5,6 +5,18 @@ kernel32 = ctypes.WinDLL('kernel32')
 # BOOL QueryPerformanceCounter(LARGE_INTEGER *lpPerformanceCount);
 # BOOL QueryPerformanceFrequency(LARGE_INTEGER *lpFrequency);
 
+# typedef union _LARGE_INTEGER {
+#  struct {
+#    DWORD LowPart;
+#    LONG  HighPart;
+#  } DUMMYSTRUCTNAME;
+#  struct {
+#    DWORD LowPart;
+#    LONG  HighPart;
+#  } u;
+#  LONGLONG QuadPart;
+# } LARGE_INTEGER;
+
 def performance():
     counter = kernel32.QueryPerformanceCounter
     counter.argtypes = [ctypes.c_void_p]
